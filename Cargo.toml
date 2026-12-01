@@ -36,7 +36,7 @@ chrono = { version = "0.4", features = ["serde"] } # For timestamps in presets
 [dev-dependencies]
 tokio-test = "0.4" # For async testing
 criterion = "0.8"  # For benchmarking
-rstest = "0.28"
+rstest = "0.29"
 
 # [[bench]]
 # name = "effects_benchmark"
